@@ -1,0 +1,16 @@
+# Dependências dos notebooks desta pasta (Python 3.10).
+# Versões testadas: Python 3.10.11, numpy 2.2.6, pandas 2.3.3, matplotlib 3.10.9,
+# pillow 12.3.0, opencv 5.0.0, torch 2.14.1, transformers 5.19.0, ultralytics 8.4.174
+
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+pillow>=10.0
+opencv-python>=4.8
+torch>=2.1
+transformers>=4.45
+ultralytics>=8.3
+
+# Para abrir e executar os notebooks
+jupyter
+ipykernel
